@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" fill="none">
+    <defs>
+        <linearGradient id="sky" x1="600" y1="0" x2="600" y2="630" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#8DC9E9"/>
+            <stop offset="1" stop-color="#E8F6F5"/>
+        </linearGradient>
+        <linearGradient id="water" x1="600" y1="630" x2="600" y2="960" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#62CFC8"/>
+            <stop offset="1" stop-color="#147E7D"/>
+        </linearGradient>
+        <linearGradient id="hill" x1="600" y1="360" x2="600" y2="680" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#7BBE8A"/>
+            <stop offset="1" stop-color="#286B4D"/>
+        </linearGradient>
+        <filter id="shadow" x="170" y="188" width="876" height="186" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+            <feGaussianBlur stdDeviation="12"/>
+        </filter>
+    </defs>
+    <path fill="url(#sky)" d="M0 0h1200v660H0z"/>
+    <path fill="#fff" fill-opacity=".26" d="M0 120c89-60 144-49 215-3 72-68 166-48 205 6 87-41 173-14 208 38H0v-41Zm705 8c76-56 162-37 201 7 59-42 165-35 206 20h88v31H682c-14-23-4-43 23-58Z"/>
+    <path fill="#A8D9E5" d="m0 492 132-106 112 78 146-162 159 166 135-129 148 141 117-98 151 123v162H0V492Z" opacity=".8"/>
+    <path fill="#81B9B2" d="m0 553 130-104 130 101 145-120 128 110 133-129 152 125 116-90 124 98 142-88v180H0V553Z" opacity=".7"/>
+    <path fill="url(#hill)" d="M0 594c176-58 302-36 449 17 158-71 297-49 427 0 142-52 230-38 324 0v177H0V594Z"/>
+    <path fill="#286746" d="M0 660c131-37 225-19 334 22 107-39 195-34 297 0 155-53 290-30 390 4 78-27 122-25 179-4v126H0V660Z" opacity=".72"/>
+
+    <g opacity=".95">
+        <path fill="#1C583F" d="M67 478h24v178H67z"/><path fill="#28744F" d="M79 336c-54 62-57 122-48 164 30 7 67-2 89-30 17-44-1-96-41-134Z"/>
+        <path fill="#38885C" d="M74 371c-45 38-55 87-42 120 33 4 70-12 88-38 7-35-12-66-46-82Z"/>
+        <path fill="#1C583F" d="M1080 473h26v190h-26z"/><path fill="#28744F" d="M1092 319c-56 66-59 127-47 169 34 8 73-3 96-32 18-46-2-100-49-137Z"/>
+        <path fill="#38885C" d="M1090 355c-44 42-56 91-39 124 35 4 73-14 91-42 6-34-16-67-52-82Z"/>
+        <path fill="#1C583F" d="M180 535h18v117h-18z"/><path fill="#438F61" d="M188 447c-35 41-39 79-31 106 21 5 46-2 60-20 11-29-1-63-29-86Z"/>
+        <path fill="#1C583F" d="M1002 530h20v128h-20z"/><path fill="#438F61" d="M1011 431c-37 43-41 83-32 111 22 5 48-2 63-21 11-30-1-66-31-90Z"/>
+    </g>
+
+    <path fill="#163F37" fill-opacity=".2" filter="url(#shadow)" d="M228 240h742v106H228z"/>
+    <path fill="#EDEBE2" d="M184 593h832v367H184z"/>
+    <path fill="#C5DAD1" d="M184 593h832v39H184z"/>
+    <path fill="#E8B76C" d="M184 630h832v17H184z"/>
+    <path fill="#315B4D" d="M184 647h832v313H184z"/>
+    <path fill="#E6F3E9" d="M214 672h156v251H214z"/>
+    <path fill="#C6E9E0" d="M236 697h111v200H236z"/>
+    <path fill="#F28E67" d="M390 672h95v251h-95z"/>
+    <path fill="#F6C670" d="M492 672h95v251h-95z"/>
+    <path fill="#E7F1DC" d="M594 672h95v251h-95z"/>
+    <path fill="#55A890" d="M696 672h95v251h-95z"/>
+    <path fill="#E7F1DC" d="M798 672h95v251h-95z"/>
+    <path fill="#F28E67" d="M900 672h86v251h-86z"/>
+    <path fill="#244A3C" d="M214 922h772v18H214z"/>
+    <path fill="#F7F1D9" d="M236 697h111v12H236zm154 0h95v12h-95zm102 0h95v12h-95zm102 0h95v12h-95zm102 0h95v12h-95zm102 0h95v12h-95zm102 0h86v12h-86z"/>
+
+    <path fill="#193D46" d="M151 346h898v26H151z"/>
+    <path fill="#1D7190" d="M180 259h838l-29 92H207l-27-92Z"/>
+    <path fill="#75BCD0" d="M207 265h783l-20 62H226l-19-62Z"/>
+    <path fill="#317D8C" d="M225 331h748v15H225z"/>
+    <path fill="#F6CC68" d="M240 348h719v9H240z"/>
+    <text x="600" y="311" fill="#F9F9EF" font-family="Arial, sans-serif" font-size="54" font-weight="800" text-anchor="middle" letter-spacing="2">THE FOREST ISLAND</text>
+    <text x="600" y="340" fill="#F6E7A8" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="7">PURWOKERTO</text>
+
+    <path fill="#EAF8F2" d="M0 760c177-43 282 5 428 25 187 26 319-31 457-25 129 6 210 42 315 14v186H0V760Z" opacity=".15"/>
+    <path fill="url(#water)" d="M0 799c143-34 265-14 409 11 163 29 289 8 429-14 129-20 244-14 362 17v147H0V799Z"/>
+    <path stroke="#D8FFEF" stroke-opacity=".65" stroke-width="5" d="M59 837c124-23 233-2 348 16m293-2c105-22 212-26 329-5M148 890c98-9 183 3 260 19m419-31c87-12 169-10 257 3"/>
+    <path fill="#F1FFFB" fill-opacity=".4" d="M390 822c31-7 64-4 92 3m320-12c39-8 80-8 116-1M40 870c29-6 55-5 80 0"/>
+    <path fill="#F3D478" d="M0 944c192-28 340-17 507 4 212 27 460 22 693-17v29H0v-16Z"/>
+</svg>
