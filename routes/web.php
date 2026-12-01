@@ -19,3 +19,9 @@ Route::get('/galeri', function () {
         'whatsappUrl' => 'https://wa.me/?text='.rawurlencode('Halo The Forest Island Purwokerto, saya ingin bertanya tentang tiket dan fasilitas.'),
     ]);
 })->name('galeri');
+
+Route::get('/promo', function () {
+    return view('user.promo', [
+        'whatsappUrl' => 'https://wa.me/?text='.rawurlencode('Halo The Forest Island Purwokerto, saya ingin bertanya tentang tiket dan fasilitas.'),
+    ]);
+})->name('promo');

@@ -24,7 +24,7 @@
             <ul class="mt-4 space-y-2 text-[10px] text-emerald-50/80">
                 <li><a href="{{ route('home') }}#beranda" class="transition hover:text-white">Beranda</a></li>
                 <li><a href="{{ route('wahana') }}" class="transition hover:text-white">Wahana &amp; Fasilitas</a></li>
-                <li><a href="{{ route('home') }}#promo" class="transition hover:text-white">Promo Tiket</a></li>
+                <li><a href="{{ route('promo') }}" class="transition hover:text-white">Promo Tiket</a></li>
                 <li><a href="{{ route('home') }}#lokasi" class="transition hover:text-white">Lokasi &amp; Jam Buka</a></li>
                 <li><a href="{{ route('galeri') }}" class="transition hover:text-white">Galeri</a></li>
             </ul>

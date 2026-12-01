@@ -40,7 +40,7 @@
                 </p>
 
                 <div id="promo" class="mt-6 flex flex-wrap items-center gap-3">
-                    <a href="#faq" class="inline-flex min-h-11 items-center justify-center rounded-xl border border-slate-200 bg-white px-5 text-xs font-semibold text-slate-800 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-50">
+                    <a href="{{ route('promo') }}" class="inline-flex min-h-11 items-center justify-center rounded-xl border border-slate-200 bg-white px-5 text-xs font-semibold text-slate-800 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-50">
                         Lihat Promo
                     </a>
                     <a href="{{ $whatsappUrl }}" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-emerald-950 px-5 text-xs font-semibold text-white shadow-md shadow-emerald-950/15 transition hover:bg-emerald-800">
