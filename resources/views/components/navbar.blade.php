@@ -17,7 +17,7 @@
             <a href="{{ route('home') }}#beranda" class="text-xs font-medium text-slate-700 transition hover:text-emerald-700">Beranda</a>
             <a href="{{ route('wahana') }}" class="text-xs font-medium text-slate-700 transition hover:text-emerald-700">Wahana &amp; Fasilitas</a>
             <a href="{{ route('home') }}#promo" class="text-xs font-medium text-slate-700 transition hover:text-emerald-700">Promo</a>
-            <a href="{{ route('home') }}#galeri" class="text-xs font-medium text-slate-700 transition hover:text-emerald-700">Galeri</a>
+            <a href="{{ route('galeri') }}" @class(['text-xs transition hover:text-emerald-700', 'font-semibold text-emerald-800' => request()->routeIs('galeri'), 'font-medium text-slate-700' => ! request()->routeIs('galeri')]) @if (request()->routeIs('galeri')) aria-current="page" @endif>Galeri</a>
             <a href="{{ route('home') }}#lokasi" class="text-xs font-medium text-slate-700 transition hover:text-emerald-700">Lokasi &amp; Jam Buka</a>
         </div>
 
@@ -44,7 +44,7 @@
             <a href="{{ route('home') }}#beranda" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-emerald-50">Beranda</a>
             <a href="{{ route('wahana') }}" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-emerald-50">Wahana &amp; Fasilitas</a>
             <a href="{{ route('home') }}#promo" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-emerald-50">Promo</a>
-            <a href="{{ route('home') }}#galeri" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-emerald-50">Galeri</a>
+            <a href="{{ route('galeri') }}" @class(['rounded-lg px-3 py-2.5 text-sm hover:bg-emerald-50', 'bg-emerald-50 font-semibold text-emerald-800' => request()->routeIs('galeri'), 'font-medium text-slate-700' => ! request()->routeIs('galeri')]) @if (request()->routeIs('galeri')) aria-current="page" @endif>Galeri</a>
             <a href="{{ route('home') }}#lokasi" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-emerald-50">Lokasi &amp; Jam Buka</a>
             <a href="{{ $whatsappUrl }}" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-emerald-500 px-4 py-3 text-xs font-bold tracking-wide text-white">
                 <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" aria-hidden="true">
