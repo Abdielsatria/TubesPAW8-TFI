@@ -21,13 +21,21 @@
             <a href="{{ route('home') }}#lokasi" class="text-xs font-medium text-slate-700 transition hover:text-emerald-700">Lokasi &amp; Jam Buka</a>
         </div>
 
-        <a href="{{ $whatsappUrl }}" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-2 rounded-full bg-emerald-500 px-4 py-2.5 text-[10px] font-bold tracking-wide text-white shadow-sm transition hover:bg-emerald-600 md:inline-flex">
-            <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
-                <path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L4 20l1.2-3.4A8.4 8.4 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-                <path d="M9 8.5c.3-.5.6-.5 1-.5l.8 1.8-.8.9c.7 1.3 1.7 2.2 3 2.8l.8-.9 1.8.8c0 .4-.1.8-.5 1-1 .6-2.4.2-4.1-.8-1.6-1-2.8-2.4-3-3.6-.1-.6.3-1.2 1-1.5Z" fill="currentColor"/>
-            </svg>
-            HUBUNGI KAMI
-        </a>
+        <div class="hidden items-center gap-2 md:flex">
+            <a href="{{ Route::has('admin.login') ? route('admin.login') : url('/admin/login') }}" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-900">
+                <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
+                    <path d="M8 10V7a4 4 0 1 1 8 0v3M6 10h12v10H6zM12 14v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Login Admin
+            </a>
+            <a href="{{ $whatsappUrl }}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-4 py-2.5 text-[10px] font-bold tracking-wide text-white shadow-sm transition hover:bg-emerald-600">
+                <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
+                    <path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L4 20l1.2-3.4A8.4 8.4 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                    <path d="M9 8.5c.3-.5.6-.5 1-.5l.8 1.8-.8.9c.7 1.3 1.7 2.2 3 2.8l.8-.9 1.8.8c0 .4-.1.8-.5 1-1 .6-2.4.2-4.1-.8-1.6-1-2.8-2.4-3-3.6-.1-.6.3-1.2 1-1.5Z" fill="currentColor"/>
+                </svg>
+                HUBUNGI KAMI
+            </a>
+        </div>
 
         <button type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-emerald-900 transition hover:bg-emerald-50 md:hidden" data-menu-toggle aria-controls="mobile-menu" aria-expanded="false" aria-label="Buka menu navigasi">
             <svg data-menu-open-icon viewBox="0 0 24 24" class="h-5 w-5" fill="none" aria-hidden="true">
@@ -52,6 +60,12 @@
                     <path d="M9 8.5c.3-.5.6-.5 1-.5l.8 1.8-.8.9c.7 1.3 1.7 2.2 3 2.8l.8-.9 1.8.8c0 .4-.1.8-.5 1-1 .6-2.4.2-4.1-.8-1.6-1-2.8-2.4-3-3.6-.1-.6.3-1.2 1-1.5Z" fill="currentColor"/>
                 </svg>
                 HUBUNGI KAMI
+            </a>
+            <a href="{{ Route::has('admin.login') ? route('admin.login') : url('/admin/login') }}" class="mt-2 inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-xs font-semibold text-slate-700 transition hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-900">
+                <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
+                    <path d="M8 10V7a4 4 0 1 1 8 0v3M6 10h12v10H6zM12 14v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Login Admin
             </a>
         </div>
     </div>
