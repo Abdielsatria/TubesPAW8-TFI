@@ -3,19 +3,6 @@
 @section('title', 'Galeri | The Forest Island Purwokerto')
 
 @section('content')
-    @php
-        $galleries = [
-            ['category' => 'Foto', 'title' => 'Outdoor Luas', 'caption' => 'Sejuk dan Rapih', 'image' => 'images/tfi/galeri-1.jpg'],
-            ['category' => 'Keluarga', 'title' => 'Kolam Anak', 'caption' => 'Nyaman untuk keluarga', 'image' => 'images/tfi/galeri-2.jpg'],
-            ['category' => 'Trendy', 'title' => 'Spot Foto', 'caption' => 'Backdrops Aestetik', 'image' => 'images/tfi/galeri-3.jpg'],
-            ['category' => 'Kuliner', 'title' => 'Cafe & Resto', 'caption' => 'Tempat istirahat', 'image' => 'images/tfi/galeri-4.jpg'],
-            ['category' => 'View', 'title' => 'Taman Dinosaurus', 'caption' => 'Aneka Jenis Dinosaurus', 'image' => 'images/tfi/galeri-5.jpg'],
-            ['category' => 'Fresh', 'title' => 'Kolam Dewasa', 'caption' => 'Segar & bersih', 'image' => 'images/tfi/galeri-6.jpg'],
-            ['category' => 'Relaks', 'title' => 'Gazebo', 'caption' => 'Santai & nyaman', 'image' => 'images/tfi/galeri-7.jpg'],
-            ['category' => 'Mudah', 'title' => 'Akses & Parkir', 'caption' => 'Nyaman sebelum masuk', 'image' => 'images/tfi/galeri-8.jpg'],
-        ];
-    @endphp
-
     <section class="bg-[#fbfcf8] px-5 py-14 sm:px-8 sm:py-16">
         <div class="mx-auto max-w-7xl">
             <header class="text-center">
@@ -36,18 +23,15 @@
                     <article class="group overflow-hidden rounded-2xl border border-slate-200/70 bg-white shadow-xs transition hover:shadow-md">
                         <div class="relative aspect-[4/3] w-full overflow-hidden bg-emerald-100">
                             <img
-                                src="{{ asset($gallery['image']) }}"
+                                src="{{ $gallery->imageUrl() }}"
                                 onerror="this.onerror=null;this.src='{{ asset('images/tfi/hero-placeholder.svg') }}'"
-                                alt="{{ $gallery['title'] }}"
+                                alt="{{ $gallery->title }}"
                                 class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                             >
-                            <span class="absolute top-3 left-3 rounded-full bg-slate-900/65 px-2.5 py-1 text-[10px] font-semibold text-white backdrop-blur-xs">
-                                {{ $gallery['category'] }}
-                            </span>
                         </div>
                         <div class="p-4">
-                            <h2 class="text-sm font-bold text-emerald-950">{{ $gallery['title'] }}</h2>
-                            <p class="mt-0.5 text-xs text-slate-500">{{ $gallery['caption'] }}</p>
+                            <h2 class="text-sm font-bold text-emerald-950">{{ $gallery->title }}</h2>
+                            <p class="mt-0.5 text-xs text-slate-500">{{ $gallery->caption }}</p>
                         </div>
                     </article>
                 @endforeach

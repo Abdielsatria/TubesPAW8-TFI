@@ -2,12 +2,18 @@
 
 namespace Tests\Feature;
 
+use Database\Seeders\GalleryPhotoSeeder;
+use Illuminate\Foundation\Testing\LazilyRefreshDatabase;
 use Tests\TestCase;
 
 class GaleriPageTest extends TestCase
 {
+    use LazilyRefreshDatabase;
+
     public function test_gallery_page_displays_all_eight_gallery_items(): void
     {
+        $this->seed(GalleryPhotoSeeder::class);
+
         $response = $this->get('/galeri');
 
         $response

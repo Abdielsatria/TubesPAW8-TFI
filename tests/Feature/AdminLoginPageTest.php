@@ -40,4 +40,11 @@ class AdminLoginPageTest extends TestCase
 
         $response->assertRedirect(route('admin.dashboard'));
     }
+
+    public function test_admin_logout_submission_redirects_to_login(): void
+    {
+        $response = $this->post(route('admin.logout'));
+
+        $response->assertRedirect(route('admin.login'));
+    }
 }

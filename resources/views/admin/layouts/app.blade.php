@@ -56,11 +56,11 @@
                             </svg>
                             Tiket &amp; Promo
                         </a>
-                        <a href="{{ route('admin.galeri') }}" @class([
+                        <a href="{{ route('admin.galeri.index') }}" @class([
                             'flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm font-medium transition',
-                            'bg-[#153B2B] text-white shadow-sm' => request()->routeIs('admin.galeri'),
-                            'text-slate-600 hover:bg-white hover:text-[#153B2B]' => ! request()->routeIs('admin.galeri'),
-                        ]) @if (request()->routeIs('admin.galeri')) aria-current="page" @endif>
+                            'bg-[#153B2B] text-white shadow-sm' => request()->routeIs('admin.galeri.*'),
+                            'text-slate-600 hover:bg-white hover:text-[#153B2B]' => ! request()->routeIs('admin.galeri.*'),
+                        ]) @if (request()->routeIs('admin.galeri.*')) aria-current="page" @endif>
                             <svg viewBox="0 0 24 24" class="h-4 w-4 shrink-0" fill="none" aria-hidden="true">
                                 <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/>
                                 <circle cx="9" cy="9" r="1.5" stroke="currentColor" stroke-width="1.6"/>
@@ -86,16 +86,16 @@
                 </div>
             </nav>
 
-            <div class="mt-5 flex items-center justify-between rounded-lg bg-[#e9eeea] px-3 py-2.5 lg:mt-auto">
-                <div class="flex items-center gap-2 text-xs font-medium text-slate-600">
-                    <svg viewBox="0 0 24 24" class="h-4 w-4 text-emerald-700" fill="none" aria-hidden="true">
-                        <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/>
-                        <path d="m8.5 12 2.3 2.3 4.7-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <form method="POST" action="{{ route('admin.logout') }}" class="mt-5 lg:mt-auto">
+                @csrf
+                <button type="submit" class="flex w-full items-center gap-2.5 rounded-xl bg-red-50 px-3 py-3 text-sm font-semibold text-red-600 transition hover:bg-red-100">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5 shrink-0" fill="none" aria-hidden="true">
+                        <path d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="m18 15 3-3m0 0-3-3m3 3H9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
-                    <span>v1.4 Live Mode</span>
-                </div>
-                <a href="{{ route('home') }}" class="text-xs font-semibold text-emerald-800 transition hover:text-emerald-950">Pratinjau</a>
-            </div>
+                    Log Out
+                </button>
+            </form>
         </aside>
 
         <div>
@@ -136,5 +136,6 @@
             </main>
         </div>
     </div>
+    @stack('scripts')
 </body>
 </html>

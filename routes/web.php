@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\Admin\GalleryPhotoController;
+use App\Models\GalleryPhoto;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('admin')->name('admin.')->group(function () {
@@ -13,6 +15,10 @@ Route::prefix('admin')->name('admin.')->group(function () {
         return redirect()->route('admin.dashboard');
     })->name('login.submit');
 
+    Route::post('/logout', function () {
+        return redirect()->route('admin.login');
+    })->name('logout');
+
     Route::get('/dashboard', function () {
         return view('admin.dashboard');
     })->name('dashboard');
@@ -23,11 +29,11 @@ Route::prefix('admin')->name('admin.')->group(function () {
         ]);
     })->name('tiket-promo');
 
-    Route::get('/galeri', function () {
-        return view('admin.placeholder', [
-            'sectionTitle' => 'Galeri Foto',
-        ]);
-    })->name('galeri');
+    Route::get('/galeri', [GalleryPhotoController::class, 'index'])->name('galeri.index');
+    Route::get('/galeri/create', [GalleryPhotoController::class, 'create'])->name('galeri.create');
+    Route::post('/galeri', [GalleryPhotoController::class, 'store'])->name('galeri.store');
+    Route::get('/galeri/{galleryPhoto}/edit', [GalleryPhotoController::class, 'edit'])->name('galeri.edit');
+    Route::put('/galeri/{galleryPhoto}', [GalleryPhotoController::class, 'update'])->name('galeri.update');
 
     Route::get('/wahana-fasilitas', function () {
         return view('admin.placeholder', [
@@ -50,6 +56,10 @@ Route::get('/wahana', function () {
 
 Route::get('/galeri', function () {
     return view('user.galeri', [
+        'galleries' => GalleryPhoto::query()
+            ->orderBy('position')
+            ->orderBy('id')
+            ->get(),
         'whatsappUrl' => 'https://wa.me/?text='.rawurlencode('Halo The Forest Island Purwokerto, saya ingin bertanya tentang tiket dan fasilitas.'),
     ]);
 })->name('galeri');
