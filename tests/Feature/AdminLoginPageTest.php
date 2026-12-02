@@ -38,6 +38,6 @@ class AdminLoginPageTest extends TestCase
             'password' => 'password',
         ]);
 
-        $response->assertRedirect('/admin/dashboard');
+        $response->assertRedirect(route('admin.dashboard'));
     }
 }

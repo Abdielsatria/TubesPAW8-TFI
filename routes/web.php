@@ -2,15 +2,39 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/admin/login', function () {
-    return view('admin.login', [
-        'whatsappUrl' => 'https://wa.me/?text='.rawurlencode('Halo The Forest Island Purwokerto, saya ingin bertanya tentang tiket dan fasilitas.'),
-    ]);
-})->name('admin.login');
+Route::prefix('admin')->name('admin.')->group(function () {
+    Route::get('/login', function () {
+        return view('admin.login', [
+            'whatsappUrl' => 'https://wa.me/?text='.rawurlencode('Halo The Forest Island Purwokerto, saya ingin bertanya tentang tiket dan fasilitas.'),
+        ]);
+    })->name('login');
 
-Route::post('/admin/login', function () {
-    return redirect('/admin/dashboard');
-})->name('admin.login.submit');
+    Route::post('/login', function () {
+        return redirect()->route('admin.dashboard');
+    })->name('login.submit');
+
+    Route::get('/dashboard', function () {
+        return view('admin.dashboard');
+    })->name('dashboard');
+
+    Route::get('/tiket-promo', function () {
+        return view('admin.placeholder', [
+            'sectionTitle' => 'Tiket & Promo',
+        ]);
+    })->name('tiket-promo');
+
+    Route::get('/galeri', function () {
+        return view('admin.placeholder', [
+            'sectionTitle' => 'Galeri Foto',
+        ]);
+    })->name('galeri');
+
+    Route::get('/wahana-fasilitas', function () {
+        return view('admin.placeholder', [
+            'sectionTitle' => 'Wahana & Fasilitas',
+        ]);
+    })->name('wahana');
+});
 
 Route::get('/', function () {
     return view('user.home', [
