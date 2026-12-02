@@ -22,7 +22,7 @@
         </div>
 
         <div class="hidden items-center gap-2 md:flex">
-            <a href="{{ Route::has('admin.login') ? route('admin.login') : url('/admin/login') }}" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-900">
+            <a href="{{ route('admin.login') }}" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-900">
                 <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
                     <path d="M8 10V7a4 4 0 1 1 8 0v3M6 10h12v10H6zM12 14v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
@@ -61,7 +61,7 @@
                 </svg>
                 HUBUNGI KAMI
             </a>
-            <a href="{{ Route::has('admin.login') ? route('admin.login') : url('/admin/login') }}" class="mt-2 inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-xs font-semibold text-slate-700 transition hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-900">
+            <a href="{{ route('admin.login') }}" class="mt-2 inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-xs font-semibold text-slate-700 transition hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-900">
                 <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
                     <path d="M8 10V7a4 4 0 1 1 8 0v3M6 10h12v10H6zM12 14v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>

@@ -21,3 +21,16 @@ if (menuToggle instanceof HTMLButtonElement && mobileMenu instanceof HTMLElement
         link.addEventListener('click', () => setMenuOpen(false));
     });
 }
+
+const passwordToggle = document.querySelector('[data-password-toggle]');
+const passwordInput = document.querySelector('#password');
+
+if (passwordToggle instanceof HTMLButtonElement && passwordInput instanceof HTMLInputElement) {
+    passwordToggle.addEventListener('click', () => {
+        const isPasswordVisible = passwordInput.type === 'password';
+
+        passwordInput.type = isPasswordVisible ? 'text' : 'password';
+        passwordToggle.setAttribute('aria-label', isPasswordVisible ? 'Sembunyikan kata sandi' : 'Tampilkan kata sandi');
+        passwordToggle.setAttribute('aria-pressed', String(isPasswordVisible));
+    });
+}

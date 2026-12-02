@@ -2,6 +2,16 @@
 
 use Illuminate\Support\Facades\Route;
 
+Route::get('/admin/login', function () {
+    return view('admin.login', [
+        'whatsappUrl' => 'https://wa.me/?text='.rawurlencode('Halo The Forest Island Purwokerto, saya ingin bertanya tentang tiket dan fasilitas.'),
+    ]);
+})->name('admin.login');
+
+Route::post('/admin/login', function () {
+    return redirect('/admin/dashboard');
+})->name('admin.login.submit');
+
 Route::get('/', function () {
     return view('user.home', [
         'whatsappUrl' => 'https://wa.me/?text='.rawurlencode('Halo The Forest Island Purwokerto, saya ingin bertanya tentang tiket dan fasilitas.'),
