@@ -1,7 +1,7 @@
 <footer class="bg-[#123f30] text-white">
     <div class="mx-auto grid max-w-7xl gap-9 px-5 py-10 sm:px-8 sm:py-12 md:grid-cols-2 lg:grid-cols-[1.25fr_1fr_1.15fr_1.35fr] lg:gap-10">
         <div>
-            <a href="#beranda" class="inline-flex items-center gap-2.5">
+            <a href="{{ route('home') }}" class="inline-flex items-center gap-2.5">
                 <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white text-emerald-800">
                     <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" aria-hidden="true">
                         <path d="M12 21V10m0 7c-5.5 0-8-3.2-8-7 4.7 0 7.3 2 8 5m0-2c0-4.5 2.8-7 7-7 0 3.8-2.2 7-7 8Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -22,11 +22,11 @@
         <div>
             <h2 class="text-[10px] font-bold tracking-[0.14em] text-white">TAUTAN CEPAT</h2>
             <ul class="mt-4 space-y-2 text-[10px] text-emerald-50/80">
-                <li><a href="#beranda" class="transition hover:text-white">Beranda</a></li>
-                <li><a href="#wahana" class="transition hover:text-white">Wahana &amp; Fasilitas</a></li>
-                <li><a href="#promo" class="transition hover:text-white">Promo Tiket</a></li>
-                <li><a href="#lokasi" class="transition hover:text-white">Lokasi &amp; Jam Buka</a></li>
-                <li><a href="#galeri" class="transition hover:text-white">Galeri</a></li>
+                <li><a href="{{ route('home') }}#beranda" class="transition hover:text-white">Beranda</a></li>
+                <li><a href="{{ route('wahana') }}" class="transition hover:text-white">Wahana &amp; Fasilitas</a></li>
+                <li><a href="{{ route('promo') }}" class="transition hover:text-white">Promo Tiket</a></li>
+                <li><a href="{{ route('home') }}#lokasi" class="transition hover:text-white">Lokasi &amp; Jam Buka</a></li>
+                <li><a href="{{ route('galeri') }}" class="transition hover:text-white">Galeri</a></li>
             </ul>
         </div>
 

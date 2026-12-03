@@ -40,7 +40,7 @@
                 </p>
 
                 <div id="promo" class="mt-6 flex flex-wrap items-center gap-3">
-                    <a href="#faq" class="inline-flex min-h-11 items-center justify-center rounded-xl border border-slate-200 bg-white px-5 text-xs font-semibold text-slate-800 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-50">
+                    <a href="{{ route('promo') }}" class="inline-flex min-h-11 items-center justify-center rounded-xl border border-slate-200 bg-white px-5 text-xs font-semibold text-slate-800 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-50">
                         Lihat Promo
                     </a>
                     <a href="{{ $whatsappUrl }}" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-emerald-950 px-5 text-xs font-semibold text-white shadow-md shadow-emerald-950/15 transition hover:bg-emerald-800">
@@ -91,7 +91,7 @@
                 <h2 class="text-2xl font-bold tracking-tight text-emerald-950 sm:text-3xl">Fasilitas &amp; Kenyamanan</h2>
                 <p class="mt-2 text-xs text-slate-600 sm:text-sm">Fasilitas Utama: Ruang Santai, Toilet, Gazebo, dan Area parkir.</p>
                 <div class="mt-5 flex flex-wrap justify-center gap-2.5">
-                    <a href="#galeri" class="inline-flex min-h-9 items-center rounded-full border border-slate-200 bg-white px-4 text-[10px] font-semibold text-slate-700 transition hover:border-emerald-300 hover:text-emerald-800">Lihat Galeri</a>
+                    <a href="{{ route('galeri') }}" class="inline-flex min-h-9 items-center rounded-full border border-slate-200 bg-white px-4 text-[10px] font-semibold text-slate-700 transition hover:border-emerald-300 hover:text-emerald-800">Lihat Galeri</a>
                     <a href="{{ $whatsappUrl }}" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-9 items-center rounded-full bg-emerald-950 px-4 text-[10px] font-semibold text-white transition hover:bg-emerald-800">Tanya Fasilitas via WhatsApp</a>
                 </div>
             </div>

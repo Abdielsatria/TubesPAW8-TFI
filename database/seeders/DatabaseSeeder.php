@@ -21,5 +21,9 @@ class DatabaseSeeder extends Seeder
             'name' => 'Test User',
             'email' => 'test@example.com',
         ]);
+
+        $this->call(GalleryPhotoSeeder::class);
+        $this->call(TicketOfferSeeder::class);
+        $this->call(AttractionSeeder::class);
     }
 }
